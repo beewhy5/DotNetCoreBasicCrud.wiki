@@ -1,0 +1,1 @@
+DotNetCoreBasicCrud was created while completing the beginner course on the Microsoft Virtual Academy with Scott Hanselman.  
